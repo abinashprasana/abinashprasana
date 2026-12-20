@@ -1,78 +1,126 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a3a5c,100:0d1117&height=120&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a3a5c,100:0d1117&height=200&section=header&text=Abinash%20Prasana%20Selvanathan&fontSize=42&fontColor=e6edf3&fontAlignY=36&desc=MSc%20Artificial%20Intelligence%20%C2%B7%20Dublin%2C%20Ireland&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Abinash Prasana Selvanathan, MSc Artificial Intelligence, Dublin, Ireland"/>
 
-# Abinash Prasana Selvanathan
+<a href="https://abinashprasana.github.io/abinash_portfolio/"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=MSc+AI+graduate%2C+First+Class+Honours;Python+and+SQL+for+data+and+machine+learning;Started+out+in+hospital+IT+at+Deloitte;Open+to+entry-level+roles+in+Ireland" alt="MSc AI graduate. Python and SQL for data and machine learning. Started out in hospital IT at Deloitte. Open to entry-level roles in Ireland."/></a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abinash-prasana-s-2515b7221)
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abinashprasana400@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abinashprasana)
+<br/>
 
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-1a3a5c?style=for-the-badge&logo=githubpages&logoColor=white)](https://abinashprasana.github.io/abinash_portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abinash-prasana-selvanathan-2515b7221)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abinashprasana400@gmail.com)
 
----
+<br/>
 
-## 👋 About Me
-
-I am an MSc Artificial Intelligence student at Dublin Business School in Dublin, Ireland, graduating in September 2026. I build end-to-end AI systems on real-world datasets, from retrieval-augmented pipelines to explainable ML tools.
-
-Before my MSc I worked as an **Associate Analyst at Deloitte** in Hyderabad, supporting HIPAA-compliant healthcare IT systems including Epic EMR and ServiceNow in a regulated enterprise environment.
-
----
-
-## 🔭 What I Am Currently Building
-
-- RAG systems for clinical and research Q&A using FAISS, sentence transformers and locally-run generation models
-- Time series forecasting with LSTM, GRU and TCN on real environmental sensor data
-- Explainable recommender systems using SHAP and LIME with popularity bias analysis
-- End-to-end ML pipelines from raw data cleaning through to deployed Streamlit and Flask dashboards
-
----
-
-## 🛠️ Technical Stack
-
-<div align="center">
-
-**Languages and Core Libraries**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-**AI and NLP Tools**
-
-![FAISS](https://img.shields.io/badge/FAISS-Vector_Search-6E56CF?style=flat-square)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![NLTK](https://img.shields.io/badge/NLTK-NLP-154f3c?style=flat-square)
-![SHAP](https://img.shields.io/badge/SHAP-XAI-FF6B6B?style=flat-square)
-
-**Dashboards and Deployment**
-
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/glance-mobile.svg"/>
+  <img src="./assets/glance.svg" width="100%" alt="MSc AI, First Class Honours. Deloitte, Epic EMR. Python and SQL for data, ML and software. Dublin, Ireland, open to entry-level roles."/>
+</picture>
 
 </div>
 
----
+## 👋 About me
 
-## 🎓 Education and Experience
+I'm an AI graduate who started out in hospital IT. I finished my MSc in Artificial Intelligence at Dublin Business School in 2026 with First Class Honours, and I do most of my work in Python and SQL.
 
-**MSc Artificial Intelligence** — Dublin Business School, Ireland *(2025 – 2026)*
+At Deloitte I was an Associate Analyst on the Epic EMR team for just over a year. I traced recurring faults on live hospital systems back to their causes, tested Epic after updates and migrations, and coordinated patching across several technical teams. That job taught me to check things properly before calling them fixed, and I still work that way.
 
-**Associate Analyst** — Deloitte, Hyderabad, India *(Nov 2023 – Dec 2024)*
-Supporting HIPAA-compliant healthcare IT systems including Epic EMR, ServiceNow, and Active Directory in a regulated enterprise environment.
+> 🛂 I hold Stamp 1G, which allows me to work full time in Ireland without an employment permit for up to 24 months.
 
-**BSc Computer Technology** — Sri Krishna Adithya College, India
+```python
+abinash = {
+    "home":        "Dublin, Ireland",
+    "degree":      "MSc AI, First Class Honours",
+    "experience":  "Deloitte, Epic EMR team",
+    "works_with":  ["Python", "SQL", "ML", "data pipelines"],
+    "speaks":      ["English", "Tamil"],
+    "looking_for": "entry-level data, AI, software or IT",
+}
+```
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## 🗂️ Data I've worked with
+
+| Field | Data | What I did with it |
+|---|---|---|
+| 🏥 **Healthcare** | MIMIC-IV hospital records and 331,793 de-identified discharge notes | Clinical question answering, risk prediction, leakage checks on patient timelines |
+| 🛠️ **IT operations** | 23,102 ServiceNow incidents (UCI) and the BPI Challenge 2013 event log | Predicting SLA breaches from what is known while a ticket is still open |
+| 🏛️ **Irish public data** | CSO, ECB and OECD statistics, Census 2022 small areas, TED and eTenders contract notices, Dáil debates | Tracking revisions over time, spatial joins, daily data collection |
+| 💳 **Banking and payments** | 45,211 real customers (UCI Bank Marketing) and 600,000 synthetic card transactions | Churn modelling, SQL reconciliation, anomaly screening |
+
+Before the MSc, the data was live: incident queues and user access on Epic, ServiceNow, Active Directory and Citrix at Deloitte.
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## 🛠️ Tech stack
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a3a5c,100:0d1117&height=80&section=footer" width="100%"/>
+<table>
+<tr>
+<td align="center" width="170"><b>📊 Data</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=python" width="44" alt="Python" title="Python"/>
+<img src="https://skillicons.dev/icons?i=postgres" width="44" alt="PostgreSQL" title="PostgreSQL"/>
+<img src="./assets/stack/duckdb.svg" width="44" alt="DuckDB" title="DuckDB"/>
+<img src="./assets/stack/dbt.svg" width="44" alt="dbt" title="dbt"/>
+<img src="https://skillicons.dev/icons?i=sqlite" width="44" alt="SQLite" title="SQLite"/>
+<img src="./assets/stack/pandas.svg" width="44" alt="pandas" title="pandas"/>
+<img src="./assets/stack/numpy.svg" width="44" alt="NumPy" title="NumPy"/>
+<img src="./assets/stack/powerbi.svg" width="44" alt="Power BI" title="Power BI"/>
+</td>
+</tr>
+<tr>
+<td align="center"><b>🤖 Machine learning and AI</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=pytorch" width="44" alt="PyTorch" title="PyTorch"/>
+<img src="https://skillicons.dev/icons?i=sklearn" width="44" alt="scikit-learn" title="scikit-learn"/>
+<img src="./assets/stack/xgboost.svg" width="44" alt="XGBoost" title="XGBoost"/>
+<img src="./assets/stack/huggingface.svg" width="44" alt="Hugging Face" title="Hugging Face"/>
+<img src="./assets/stack/langchain.svg" width="44" alt="LangChain and LangGraph" title="LangChain and LangGraph"/>
+</td>
+</tr>
+<tr>
+<td align="center"><b>🌐 Apps and APIs</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=fastapi" width="44" alt="FastAPI" title="FastAPI"/>
+<img src="https://skillicons.dev/icons?i=flask" width="44" alt="Flask" title="Flask"/>
+<img src="./assets/stack/streamlit.svg" width="44" alt="Streamlit" title="Streamlit"/>
+<img src="https://skillicons.dev/icons?i=react" width="44" alt="React" title="React"/>
+<img src="https://skillicons.dev/icons?i=ts" width="44" alt="TypeScript" title="TypeScript"/>
+<img src="https://skillicons.dev/icons?i=nextjs" width="44" alt="Next.js" title="Next.js"/>
+</td>
+</tr>
+<tr>
+<td align="center"><b>⚙️ Tools and delivery</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=docker" width="44" alt="Docker" title="Docker"/>
+<img src="https://skillicons.dev/icons?i=githubactions" width="44" alt="GitHub Actions" title="GitHub Actions"/>
+<img src="https://skillicons.dev/icons?i=git" width="44" alt="Git" title="Git"/>
+<img src="https://skillicons.dev/icons?i=vercel" width="44" alt="Vercel" title="Vercel"/>
+</td>
+</tr>
+</table>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## 🧭 Education and experience
+
+| | Role or degree | Where | When |
+|:-:|---|---|---|
+| 🎓 | **MSc Artificial Intelligence**, First Class Honours | Dublin Business School, Dublin | 2025 to 2026 |
+| 💼 | **Associate Analyst, Epic EMR** | Deloitte, Hyderabad | Nov 2023 to Dec 2024 |
+| 🎓 | **BSc Computer Technology**, First Class with Distinction | Sri Krishna Adithya College, Coimbatore | 2020 to 2023 |
+
+<div align="center">
+
+<br/>
+
+**📫 The quickest way to reach me is [email](mailto:abinashprasana400@gmail.com). Have a look around my [portfolio](https://abinashprasana.github.io/abinash_portfolio/) too.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a3a5c,100:0d1117&height=100&section=footer" width="100%" alt=""/>
 
 </div>
