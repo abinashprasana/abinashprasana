@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="132" viewBox="0 0 880 132" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset=".55" stop-color="#132a43"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+    <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff" stop-opacity=".15"/><stop offset=".5" stop-color="#58a6ff" stop-opacity=".6"/><stop offset="1" stop-color="#58a6ff" stop-opacity=".15"/></linearGradient>
+    <linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="-300" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#9ecbff" stop-opacity="0"/><stop offset=".5" stop-color="#9ecbff" stop-opacity=".9"/><stop offset="1" stop-color="#9ecbff" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1180 0;1180 0" keyTimes="0;.55;1" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="130" rx="16" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="878" height="130" rx="16" fill="none" stroke="url(#sweep)" stroke-width="1.8"/>
+  <g fill="#30363d"><rect x="219" y="28" width="1" height="76"/><rect x="439" y="28" width="1" height="76"/><rect x="659" y="28" width="1" height="76"/></g>
+  <g text-anchor="middle">
+    <g transform="translate(110 0)"><g opacity="1">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.09;1" dur="1.6s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.09;1" dur="1.6s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/>
+      <text y="50" font-size="30">🎓</text>
+      <text y="84" font-size="22" font-weight="700" fill="#e6edf3">MSc AI</text>
+      <text y="108" font-size="15" fill="#8b949e">First Class Honours</text></g></g>
+    <g transform="translate(330 0)"><g opacity="1">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.21;1" dur="1.6s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.21;1" dur="1.6s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/>
+      <text y="50" font-size="30">🏥</text>
+      <text y="84" font-size="22" font-weight="700" fill="#e6edf3">Deloitte</text>
+      <text y="108" font-size="15" fill="#8b949e">Epic EMR, hospital systems</text></g></g>
+    <g transform="translate(550 0)"><g opacity="1">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.32;1" dur="1.6s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.32;1" dur="1.6s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/>
+      <text y="50" font-size="30">💻</text>
+      <text y="84" font-size="22" font-weight="700" fill="#e6edf3">Python and SQL</text>
+      <text y="108" font-size="15" fill="#8b949e">Data, ML and software</text></g></g>
+    <g transform="translate(770 0)"><g opacity="1">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.43;1" dur="1.6s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.43;1" dur="1.6s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/>
+      <text y="50" font-size="30">📍</text>
+      <text y="84" font-size="22" font-weight="700" fill="#e6edf3">Dublin, Ireland</text>
+      <text y="108" font-size="15" fill="#8b949e">Open to entry-level roles</text></g></g>
+  </g>
+</svg>
