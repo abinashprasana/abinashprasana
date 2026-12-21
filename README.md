@@ -27,16 +27,10 @@ At Deloitte I was an Associate Analyst on the Epic EMR team for just over a year
 
 > 🛂 I hold Stamp 1G, which allows me to work full time in Ireland without an employment permit for up to 24 months.
 
-```python
-abinash = {
-    "home":        "Dublin, Ireland",
-    "degree":      "MSc AI, First Class Honours",
-    "experience":  "Deloitte, Epic EMR team",
-    "works_with":  ["Python", "SQL", "ML", "data pipelines"],
-    "speaks":      ["English", "Tamil"],
-    "looking_for": "entry-level data, AI, software or IT",
-}
-```
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/about-card-mobile.svg"/>
+  <img src="./assets/about-card.svg" width="100%" alt="About me as a Python dictionary: home Dublin, Ireland; degree MSc AI, First Class Honours; experience Deloitte, Epic EMR team; works with Python, SQL, ML and data pipelines; speaks English and Tamil; looking for entry-level data, AI, software or IT roles."/>
+</picture>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
